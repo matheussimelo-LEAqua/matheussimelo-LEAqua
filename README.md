@@ -1,16 +1,16 @@
-# Opa, tudo bem? Eu sou Matheus Maurício
+# Opa, tudo bem? Me chamo Matheus Maurício
 
-Estudante de **Análise e Desenvolvimento de Sistemas no IFPE** e desenvolvedor focado em **Back-end com Java e Spring Boot**. Meu forte está na base da aplicação: modelagem de domínio, arquitetura de APIs RESTful, regras de negócio, testes automatizados e deploy em produção.
+Estudante de Análise e Desenvolvimento de Sistemas no IFPE e desenvolvedor focado em Back-end com Java e Spring Boot. Meu forte está na base da aplicação: modelagem de domínio, arquitetura de APIs RESTful, regras de negócio, testes automatizados e deploy em produção.
 
-Também utilizo um fluxo moderno de engenharia assistida por IA, orquestrando agentes no **Octo** (principalmente **Antigravity** e **Codex**) para acelerar entregas e integrar interfaces front-end às minhas APIs, conseguindo tirar projetos completos do papel e levá-los até a nuvem.
+Também utilizo um fluxo moderno de engenharia assistida por IA, orquestrando agentes no Octo (principalmente Antigravity e Codex) para acelerar entregas e integrar interfaces front-end às minhas APIs, conseguindo tirar projetos completos do papel e levá-los até a nuvem.
 
 ## Sobre mim
 
-- Graduando em **Análise e Desenvolvimento de Sistemas** pelo Instituto Federal de Pernambuco (IFPE).
-- Foco técnico principal em **Java 21 e ecossistema Spring** (Spring Boot, Spring Security, Spring Data JPA, Hibernate, Flyway e Swagger/OpenAPI).
-- Desenvolvimento orientado à confiabilidade com **testes automatizados** usando **JUnit 5, Mockito e MockMvc**.
-- Experiência prática em **integração de ponta a ponta** (APIs Java integradas a front-ends Angular/TypeScript), containerização com **Docker** e publicação em nuvem (**Render, Neon e Vercel**).
-- Produtividade com **orquestração de agentes de IA** via **Octo** (**Antigravity** e **Codex**) aplicada a revisão, testes e construção de interfaces.
+- Graduando em Análise e Desenvolvimento de Sistemas pelo Instituto Federal de Pernambuco (IFPE).
+- Foco técnico principal em Java 21 e ecossistema Spring (Spring Boot, Spring Security, Spring Data JPA, Hibernate, Flyway e Swagger/OpenAPI).
+- Desenvolvimento orientado à confiabilidade com testes automatizados usando JUnit 5, Mockito e MockMvc.
+- Experiência prática em integração de ponta a ponta (APIs Java integradas a front-ends Angular/TypeScript), containerização com Docker e publicação em nuvem (Render, Neon e Vercel).
+- Produtividade com orquestração de agentes de IA via Octo (Antigravity e Codex) aplicada a revisão, testes e construção de interfaces.
 
 ## Tecnologias e Ferramentas
 
