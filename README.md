@@ -10,7 +10,7 @@ Também utilizo um fluxo moderno de engenharia assistida por IA, orquestrando ag
 - Foco técnico principal em Java 21 e ecossistema Spring (Spring Boot, Spring Security, Spring Data JPA, Hibernate, Flyway e Swagger/OpenAPI).
 - Desenvolvimento orientado à confiabilidade com testes automatizados usando JUnit 5, Mockito e MockMvc.
 - Experiência prática em integração de ponta a ponta (APIs Java integradas a front-ends Angular/TypeScript), containerização com Docker e publicação em nuvem (Render, Neon e Vercel).
-- Produtividade com orquestração de agentes de IA via Octo (Antigravity e Codex) aplicada a revisão, testes e construção de interfaces.
+- Produtividade com orquestração de agentes de IA via Octo (Antigravity e Codex) aplicada a revisão, testes e construção de interfaces, alinhado á arquitetura Spec-driven-development. 
 
 ## Tecnologias e Ferramentas
 
